@@ -12,3 +12,10 @@ def get_char_dict(name):
             else:
                 word_dict[lowered_char] = 1
     return word_dict
+
+def sort_on(items):
+    return items["num"]
+def sort_char_dict(word_dict):
+    word_dict.sort(reverse=True, key=sort_on)
+    return word_dict
+
